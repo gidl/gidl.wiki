@@ -16,12 +16,13 @@ GIDL uses XML because:
 GIDL serves several purposes:
 - simplifies migration between the four messaging frameworks
 - enables modeling tool integration
-- allows easy performance comparisons between the messaging frameworks
+- eases performance comparisons between the messaging frameworks
 
 # Documentation
-
 [Translating message definitions](Translating message definitions)
 
 [Translating service definitions](Translating service definitions)
 
-[Workarounds for missing service definitions](Workarounds for missing service definitions)
+[Service workarounds for SBE and FlatBuffers](Service workarounds for SBE and FlatBuffers)
+
+[Suggesting improvements for generated Java clients](Suggesting improvements for generated Java clients)
