@@ -17,7 +17,7 @@ float32 |float   |-      |float                   |float       |Float32 |like Ja
 float64 |double  |double |double                  |double      |Float64 |like Java double
 
 
-### String/blob types
+# Translating string/blob types
 GIDL translates string/blob types as follows:
 
 GIDL    |SBE     |Thrift |ProtoBuf |FlatBuffers |Capnp   |Comment
@@ -27,7 +27,7 @@ string  |-       |string |string   |string      |Text    |Blob with character en
 
 
 # Translating complex type definitions
-GIDL translates the complex type concepts as follows:
+GIDL translates complex types as follows:
 
 GIDL   |SBE       |Thrift    |ProtoBuf |FlatBuffers |Capnp   |Comment
 -------|----------|----------|---------|------------|--------|------------------------
@@ -47,7 +47,7 @@ Therefore, they are simplified using the messaging focus only:
 - Google FlatBuffers: "root_type" is ignored.
 - SBE: "field" serves to identify fixed size fields of a message, this is done with a "length" attribute in GIDL.
 
-### Translating message definitions
+# Translating message definitions
 GIDL translates message definitions as follows:
 
 GIDL      |SBE               |Thrift    |ProtoBuf    |FlatBuffers     |Capnp         |Comment
