@@ -24,3 +24,5 @@ Reasons to use GIDL:
 [Service workarounds for SBE and FlatBuffers](Service workarounds for SBE and FlatBuffers)
 
 [Suggesting improvements for generated Java clients](Suggesting improvements for generated Java clients)
+
+[GIDL roadmap](GIDL roadmap)
