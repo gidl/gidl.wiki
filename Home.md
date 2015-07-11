@@ -2,11 +2,11 @@
 
 ## What is GIDL?
 GIDL **translates between the Interface Definition Languages (IDLs)** of these messaging frameworks:
-- Apache Thrift: **medium latency**
-- Google Protocol Buffers (ProtoBuf): **medium latency**
-- Simple Binary Encoding (SBE): **low latency**
-- Google FlatBuffers: **low latency**
-- Cap'n Proto (capnp): **low latency**
+- Apache Thrift - **medium latency**
+- Google Protocol Buffers (ProtoBuf) - **medium latency**
+- Simple Binary Encoding (SBE) - **low latency**
+- Google FlatBuffers - **low latency**
+- Cap'n Proto (capnp) - **low latency**
 
 # Why GIDL?
 Reasons to use GIDL:
