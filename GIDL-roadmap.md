@@ -1,6 +1,6 @@
 The steps towards a completed GIDL are:
-* Document GIDL (in progress)
-* Collect IDL examples for the supported IDLs (in progress)
-* Translate the examples manually to GIDL and to the other IDLs
-* Write tests
-* Write translation tools
+  1. Document GIDL **(in progress)**
+  2. Collect IDL examples for the supported IDLs **(in progress)**
+  3. Translate the examples manually to GIDL and to the other IDLs
+  4. Write tests
+  5. Write translation tools
