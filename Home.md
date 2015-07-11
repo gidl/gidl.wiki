@@ -15,7 +15,7 @@ Reasons to use GIDL:
 - Ease performance comparisons between the messaging frameworks
 
 # Documentation
-[General design principles](General design principles)
+[Design principles](Design principles)
 
 [Translating message definitions](Translating message definitions)
 
