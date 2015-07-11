@@ -20,7 +20,7 @@ GIDL serves several purposes:
 
 # Documentation
 
-[Translating messaging definitions](Translating messaging definitions)
+[Translating message definitions](Translating message definitions)
 
 [Translating service definitions](Translating service definitions)
 
