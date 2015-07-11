@@ -8,13 +8,13 @@ GIDL **translates between the Interface Definition Languages (IDLs)** of these m
 - Google FlatBuffers - **low latency**
 - Cap'n Proto (capnp) - **low latency**
 
-# Why GIDL?
+## Why GIDL?
 Reasons to use GIDL:
 - Simplify migration between messaging frameworks
 - Speed up modeling tool integration
 - Ease performance comparisons between the messaging frameworks
 
-# Documentation
+## Documentation
 [Design principles](Design principles)
 
 [Translating message definitions](Translating message definitions)
