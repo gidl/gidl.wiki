@@ -28,3 +28,4 @@ fileId    |message schema id |-         |-           |file_identifier |@ (unique
 The missing "service" concept in  SBE and FlatBuffers is inconvenient currently, but it is always possible to add a "service" concept later on.
 This will improve readability, maintainability, clarity and usability. It is clear that this is not a performance argument, but a software engineering argument solely.
 
+[Service workarounds for SBE and FlatBuffers](Service workarounds for SBE and FlatBuffers)
