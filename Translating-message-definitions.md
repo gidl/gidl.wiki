@@ -4,7 +4,7 @@ GIDL translates basic types as follows:
 GIDL    |SBE     |Thrift |ProtoBuf                |FlatBuffers |Capnp   |Comment
 --------|--------|-------|------------------------|------------|--------|----
 bool    |(bit)set|bool   |bool                    |bool        |Bool    |like Java boolean
-char8   |char    |-      |-                       |-           |-       |Signed 8-bit char
+char    |char    |-      |-                       |-           |-       |Signed 8-bit char
 sint8   |int8    |byte   |-                       |byte        |Int8    |Signed
 sint16  |int16   |i16    |-                       |short       |Int16   |Signed
 sint32  |int32   |i32    |sint32, sfixed32, int32 |int         |Int32   |Signed
