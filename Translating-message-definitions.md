@@ -15,7 +15,7 @@ uint32  |uint32  |-      |uint32, fixed32         |uint        |UInt32  |Unsigne
 uint64  |uint64  |-      |uint64, fixed64         |ulong       |UInt64  |Unsigned
 float32 |float   |-      |float                   |float       |Float32 |like Java float
 float64 |double  |double |double                  |double      |Float64 |like Java double
-
+void    |-       |void   |void                    |-           |Void    |like Java void (no type)
 
 # Translating string/blob types
 GIDL translates string/blob types as follows:
@@ -37,8 +37,6 @@ map    |-         |map       |map      |-           |-       |like Java Map
 list   |group     |list      |repeated |vector      |List(T) |like Java List
 union  |-         |union     |oneof    |union       |union   |like C union (alternative space)
 typedef|type      |typedef   |-        |-           |using   |Renaming primitive types
-void   |-         |void      |void     |-           |Void    |like Java void, only needed for services/interfaces
-const  |-         |const     |-        |-           |const   |constant value
 
 The following type concepts were introduced with programming language support or tool support in mind, not focusing on the messaging aspect.
 Therefore, they are simplified using the messaging focus only:
@@ -47,10 +45,13 @@ Therefore, they are simplified using the messaging focus only:
 - Google FlatBuffers: "root_type" is ignored.
 - SBE: "field" serves to identify fixed size fields of a message, this is done with a "length" attribute in GIDL.
 
+Constants are not supported, they are replaced by the referenced literal. The reason for this is that you don't transport constants over the wire if you want an efficient messaging protocol.
+
+Also, objects references (basically pointers) are not supported in GIDL, because they imply specialized application logic to access the pointed-to objects later on.
+
 # Translating message definitions
 GIDL translates message definitions as follows:
 
 GIDL      |SBE               |Thrift    |ProtoBuf    |FlatBuffers     |Capnp         |Comment
 ----------|------------------|----------|------------|----------------|--------------|-----------------
 message   |message           |struct    |message     |table           |struct        |encapsulates one transmitted message
-reference |-                 |reference |reference   |reference       |reference     |references to another message, struct or table
