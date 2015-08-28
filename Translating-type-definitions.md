@@ -47,11 +47,4 @@ Therefore, they are simplified using the messaging focus only:
 
 Constants are not supported, they are replaced by the referenced literal. The reason for this is that you don't transport constants over the wire if you want an efficient messaging protocol.
 
-Also, objects references (basically pointers) are not supported in GIDL, because they imply specialized application logic to access the pointed-to objects later on.
-
-# Translating message definitions
-GIDL translates message definitions as follows:
-
-GIDL      |SBE               |Thrift    |ProtoBuf    |FlatBuffers     |Capnp         |Comment
-----------|------------------|----------|------------|----------------|--------------|-----------------
-message   |message           |struct    |message     |table           |struct        |encapsulates one transmitted message
+Objects references (similar to pointers) are not supported in GIDL, because they need specialized application logic to access the pointed-to objects later on.
