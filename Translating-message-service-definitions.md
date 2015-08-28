@@ -1,4 +1,11 @@
-## Translating remote service concepts
+## Translating message definitions
+GIDL translates message definitions as follows:
+
+GIDL      |SBE               |Thrift    |ProtoBuf    |FlatBuffers     |Capnp         |Comment
+----------|------------------|----------|------------|----------------|--------------|-----------------
+message   |message           |struct    |message     |table           |struct        |encapsulates one transmitted message
+
+## Translating service definitions
 Messages are the basic building blocks of remote services. However, looking at the detail: building remote services needs more than just messages only. 
 
 We need to be able to construct three main types of remote services:
