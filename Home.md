@@ -2,25 +2,22 @@
 
 ## What is GIDL?
 GIDL **translates between the Interface Definition Languages (IDLs)** of these messaging frameworks:
+- Simple Binary Encoding (SBE) - **low latency (LOLA)**
+- Google FlatBuffers - **low latency (LOLA)**
+- Cap'n Proto (capnp) - **low latency (LOLA)**
 - Apache Thrift - **medium latency**
 - Google Protocol Buffers (ProtoBuf) - **medium latency**
-- Simple Binary Encoding (SBE) - **low latency**
-- Google FlatBuffers - **low latency**
-- Cap'n Proto (capnp) - **low latency**
 
 ## Why GIDL?
-Reasons to use GIDL:
-- Simplify migration between messaging frameworks
-- Speed up modeling tool integration
-- Ease performance comparisons between the messaging frameworks
+Some reasons to use GIDL:
+- Migrate to low-latency (LOLA) messaging frameworks conveniently
+- Allow performance comparisons between different messaging frameworks
 
 ## Documentation
 [Design principles](Design principles)
 
-[Translating message definitions](Translating message definitions)
+[Translating type definitions](Translating type definitions)
 
-[Translating service definitions](Translating service definitions) *in combination with* [Service workarounds for SBE and FlatBuffers](Service workarounds for SBE and FlatBuffers)
-
-[Suggesting improvements for generated Java clients](Suggesting improvements for generated Java clients)
+[Translating message and service definitions](Translating message and service definitions) *in combination with* [Service workarounds for SBE and FlatBuffers](Service workarounds for SBE and FlatBuffers)
 
 [GIDL roadmap](GIDL roadmap)
